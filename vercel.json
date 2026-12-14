@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/avanly/privacidad",
+      "destination": "/avanly/privacidad/index.html"
+    },
+    {
+      "source": "/avanly/privacidad/",
+      "destination": "/avanly/privacidad/index.html"
+    }
+  ]
+}
